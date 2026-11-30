@@ -1,10 +1,10 @@
-Update Time: 2026-08-27 11:08:31
+Update Time: 2026-11-30 12:10:41
 Region: CN
-Latest OTA version: PJA110_11.H.14_3140_202608191240
-Version Name: PJA110_16.0.5.1201(CN01)
+Latest OTA version: PJA110_11.H.15_3150_202611201550
+Version Name: PJA110_16.0.5.1301(CN01)
 Android Version: Android 16
-ColorOS Version: PJA110_16.0.5.1201(CN01)
-Security Patch: 2026-08-01
-Release Time: 2026/08/27 02:17:04
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=304fdcd915c8e030d16b695562e6eb2a&p=a6c78fdd375d888b30ced9f9449e37669678f4b34f3254f38dbe00b091795597edeb6addb5713674b532d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=8e852d82b26e5d85ff3992b5e61c9565&id=6a8594ec92ce7c01836a3eec&taste=1&supportDLTaste=0&mode=1&tr=manual&s=f9313dad127fe23a028b5776c5b822bb
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-304fdcd915c8e030d16b695562e6eb2a/component-ota/26/08/27/efe213bba178450bbb65a5c3b226a56f.html
+ColorOS Version: PJA110_16.0.5.1301(CN01)
+Security Patch: 2026-11-01
+Release Time: 2026/11/30 07:59:33
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=990967854bafa0ca9aa1714e34692ee1&p=a6c78fdd365488883ace8ea742c96566c325fdb4423454f48cb903e9c72f59c0bfba628aef2e3573b56dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=5c02b4ec47f3df602be7e9d261ee16e9&id=6b039f487d8131017f15b01b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=85ddcb75a84ac62fe48091e18ccd3053
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-990967854bafa0ca9aa1714e34692ee1/component-ota/26/11/30/8e4d6df25fb44a6298dd2dfac157cd8f.html

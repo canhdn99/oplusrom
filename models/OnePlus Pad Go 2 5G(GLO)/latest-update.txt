@@ -1,10 +1,10 @@
-Update Time: 2026-10-27 00:20:20
+Update Time: 2026-12-02 16:41:23
 Region: GL
-Latest OTA version: OPD2505_11.A.36_0360_202610091649
-Version Name: OPD2505_16.0.5.1301(EX01)
+Latest OTA version: OPD2505_11.A.37_0370_202611111253
+Version Name: OPD2505_16.0.5.1302(EX01)
 Android Version: Android 16
-ColorOS Version: OPD2505_16.0.5.1301(EX01)
-Security Patch: 2026-10-01
-Release Time: 2026/10/27 00:00:43
-ROM Download Link: https://component-ota-sg.allawnos.com/downloadCheck?c=f342281c696d0515a100c85ee21fbae4&p=f088224e016b1389a4bc9b0c4435de641575139c2a36c0ea79189d869897d13612eb351dab027cb1465a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=90c64fab1dbbda92a11689fea5e2aa92&id=6ac9aa4b92ce7c01836a8120&taste=0&supportDLTaste=0&mode=1&tr=manual&s=351230e28083bdfe116f937dbd2b590d
-Changelogs: https://gauss-componentotamanual.allawnofs.com/remove-f342281c696d0515a100c85ee21fbae4/component-ota/26/10/26/f3bfc48e6443419a97834a6c074bc47c.html
+ColorOS Version: OPD2505_16.0.5.1302(EX01)
+Security Patch: 2026-11-01
+Release Time: 2026/12/02 00:18:16
+ROM Download Link: https://component-ota-sg.allawnos.com/downloadCheck?c=1519efb5e2a63d059d5ca74ccc5d5f86&p=f088224e016a1389adbc920d15618260112d10922d3ec0e0764cc682ca9283331ab0351fab017ab1400d452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=59ed230246d5ae1752ab1beb51c5e06b&id=6afe7b5f7d8131017f15abe4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=13d2ce65c376d7c7e037f1bb15241563
+Changelogs: https://gauss-componentotamanual.allawnofs.com/remove-1519efb5e2a63d059d5ca74ccc5d5f86/component-ota/26/12/01/f9db7eb55239475f98fbc1832da11e2c.html

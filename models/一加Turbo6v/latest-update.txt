@@ -1,10 +1,10 @@
-Update Time: 2026-11-18 10:38:29
+Update Time: 2026-12-03 18:43:19
 Region: CN
-Latest OTA version: PLY110_11.C.11_1110_202611041133
-Version Name: PLY110_17.0.0.101(CN01)
+Latest OTA version: PLY110_11.C.12_1120_202611272234
+Version Name: PLY110_17.0.0.102(CN01)
 Android Version: Android 17
-ColorOS Version: PLY110_17.0.0.101(CN01)
+ColorOS Version: PLY110_17.0.0.102(CN01)
 Security Patch: 2026-11-01
-Release Time: 2026/11/18 07:15:15
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=11057c9466c98f9152bd9d211ebba89b&p=a6c78fdd3654888a3dce89fa44cc34619772fbe6186054ff8cba5bb0907c5595bfec62d9b12c6522ee3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=4193f606ae548d06e38c636b5f7c2765&id=6aeae7a1350d39017fff32f2&taste=1&supportDLTaste=0&mode=1&tr=manual&s=e66711540d2c4d4df7af7ef53460c758
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-11057c9466c98f9152bd9d211ebba89b/component-ota/26/11/18/ec43dffa274f4fb3885998405c479dff.html
+Release Time: 2026/12/03 06:30:41
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=0ae2921192b96b8a84d1600f8a045402&p=a6c78fdd3654888831ce88a74b9c3060c178ffb41f3754a5d7ba5abf9e7d52c1eeb834d3b470622fb96fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=29ce2c277ee2df6d43b1010fa5a482f2&id=6b0a6eee350d39017fff5adb&taste=1&supportDLTaste=0&mode=1&tr=manual&s=3670e3da70da6e2b72927a8adced633b
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-0ae2921192b96b8a84d1600f8a045402/component-ota/26/12/03/3be1cc936c3540cfb3d0b8198e305ce9.html

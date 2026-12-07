@@ -1,10 +1,10 @@
-Update Time: 2026-10-26 07:42:40
+Update Time: 2026-12-07 08:51:05
 Region: CN
-Latest OTA version: PJX110_11.F.18_2180_202610152246
-Version Name: PJX110_16.0.5.1301(CN01)
-Android Version: Android 16
-ColorOS Version: PJX110_16.0.5.1301(CN01)
-Security Patch: 2026-10-01
-Release Time: 2026/10/26 02:31:32
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=0cfe9ee3a1acf24f5df4f6f5b647e514&p=a6c78fdd3655888b30ce8baa439836329576abb34c3754a6d1b600ee9f2d07c6e2be6bdcb57b6223ba3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=b65577fdfd4dc085a35b4ec9e6a520fd&id=6ad573eb350d39017fff15eb&taste=1&supportDLTaste=0&mode=1&tr=manual&s=32158da7c7a603413eef54bee38478b9
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-0cfe9ee3a1acf24f5df4f6f5b647e514/component-ota/26/10/26/58afe145673e43478480d1e8f3d5aad6.html
+Latest OTA version: PJX110_11.H.11_3110_202611252004
+Version Name: PJX110_17.0.1.200(CN01)
+Android Version: Android 17
+ColorOS Version: PJX110_17.0.1.200(CN01)
+Security Patch: 2026-11-01
+Release Time: 2026/12/07 06:49:28
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=6cdaaad0c6e09636127512bda71ea74c&p=a6c78fdd365488883ccedfae4ace35379371f8e41e6354f186b75aeb952e0296eebd6bdcb2713021b969d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=dddb4677cd4654eab776d8ea53180203&id=6b06f7637d8131017f15b60b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=320012779a4c00df72225e75da05e62c
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-6cdaaad0c6e09636127512bda71ea74c/component-ota/26/12/07/1754f8d13ab74c27acbbe580f4616632.html

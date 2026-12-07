@@ -1,10 +1,10 @@
-Update Time: 2026-11-03 18:22:10
+Update Time: 2026-12-07 08:51:10
 Region: CN
-Latest OTA version: PKR110_11.F.11_2110_202610310143
-Version Name: PKR110_17.0.0.101(CN01)
+Latest OTA version: PKR110_11.F.12_2120_202611301944
+Version Name: PKR110_17.0.0.102(CN01)
 Android Version: Android 17
-ColorOS Version: PKR110_17.0.0.101(CN01)
-Security Patch: 2026-09-01
-Release Time: 2026/11/03 12:47:20
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=ad8269d381568b33cf783d2af9399440&p=a6c78fdd3654888a38ceddae139c67619774f9b4436e54a58ce85bec902e5092ebbd34d2b62d3173b43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=7a7f587bb4e799b0ba475568a0d8de37&id=6ae7dc53350d39017fff2c80&taste=1&supportDLTaste=0&mode=1&tr=manual&s=88fc0f167e56c82a76fc5d32b5a2989d
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-ad8269d381568b33cf783d2af9399440/component-ota/26/11/03/6bf048144f3e4b4e8e96c52469a720f2.html
+ColorOS Version: PKR110_17.0.0.102(CN01)
+Security Patch: 2026-11-01
+Release Time: 2026/12/07 04:02:37
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=a3278148da373318f61bab4b13a8a03e&p=a6c78fdd3654888939ce8ffa10c93135c423fee0493254f680ea00ec952a07c0bbba6ad3e129622eb938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=22bb35275b75a77fcb035cf1c4b8a8b2&id=6b0d83847d8131017f15bbbd&taste=1&supportDLTaste=0&mode=1&tr=manual&s=c3079e91934722c793de94b2bc89cafd
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-a3278148da373318f61bab4b13a8a03e/component-ota/26/12/07/7d366efd345544bdb50f8a37cb054ea3.html

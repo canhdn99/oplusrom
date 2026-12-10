@@ -1,10 +1,10 @@
-Update Time: 2026-11-11 07:41:45
+Update Time: 2026-12-10 08:32:22
 Region: CN
-Latest OTA version: PLK110_11.C.80_1800_202610290542
-Version Name: PLK110_17.0.1.201(CN01)
+Latest OTA version: PLK110_11.C.86_1860_202611250553
+Version Name: PLK110_17.0.2.301(CN01)
 Android Version: Android 17
-ColorOS Version: PLK110_17.0.1.201(CN01)
-Security Patch: 2026-11-01
-Release Time: 2026/11/11 07:29:50
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=0d4a43d63dd3c2b32086e9973f1aa403&p=a6c78fdd3655888830ced4a747cc3364c525abe3183254f1d4eb00b1c07c52c3b8eb3689e0796220bb38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=b086f7256013b6477db62c73f0d64d44&id=6af4179a350d39017fff3dce&taste=1&supportDLTaste=0&mode=1&tr=manual&s=6d0b76e1e681795826b0760d7429e02b
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-0d4a43d63dd3c2b32086e9973f1aa403/component-ota/26/11/11/8b8dc5675b32418f9cdcbe0ae0d7e6fa.html
+ColorOS Version: PLK110_17.0.2.301(CN01)
+Security Patch: 2026-12-01
+Release Time: 2026/12/10 07:26:14
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=4ceb2e7f2f5598a359e90dbc77be9082&p=a6c78fdd365488883cce8caf42cb3132c473f9e34c3354a1d7eb03bcc42d02c6b9b660dee6703820be3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=fc901b0cc9625c3f2813f87f1788814a&id=6b194490350d39017fff6dbc&taste=1&supportDLTaste=0&mode=1&tr=manual&s=1699978a050c8970dac8c46616d1d1b4
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-4ceb2e7f2f5598a359e90dbc77be9082/component-ota/26/12/10/e376ff74f6c146f59c0894788e1b342c.html

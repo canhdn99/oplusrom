@@ -1,10 +1,10 @@
-Update Time: 2026-10-29 16:51:40
+Update Time: 2026-12-16 11:41:44
 Region: CN
-Latest OTA version: OPD2508_11.C.42_1420_202610222038
-Version Name: OPD2508_17.0.0.100(CN01)
+Latest OTA version: OPD2508_11.C.43_1430_202612071906
+Version Name: OPD2508_17.0.1.200(CN01)
 Android Version: Android 17
-ColorOS Version: OPD2508_17.0.0.100(CN01)
-Security Patch: 2026-10-01
-Release Time: 2026/10/29 12:24:52
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=3b4451d19783ee93e6e790dfa26841b9&p=a6c78fdd365588883aced5ab4acb60649570acb04c6254a5d1bf5bb0c77b5492bbbd3688e02d6272b43bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=cf2146581f37e91b2aef6e634bb6af20&id=6adac3c37d8131017f157d80&taste=1&supportDLTaste=0&mode=1&tr=manual&s=01487f5e30a304b53253ff18f28eec72
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-3b4451d19783ee93e6e790dfa26841b9/component-ota/26/10/29/7f5dd4836d204020a5e8eb95122513d6.html
+ColorOS Version: OPD2508_17.0.1.200(CN01)
+Security Patch: 2026-11-01
+Release Time: 2026/12/16 00:59:52
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=6dd8019704bd3ad81bf43ec4417e5eb0&p=a6c78fdd3657888a3ecedbaf409a3265c222f9e94d3454fe85eb5bba927a559bedeb6488b17e3272eb33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=bb551cb0bcb66069c576a218c228b5c3&id=6b16d0cb350d39017fff6938&taste=1&supportDLTaste=0&mode=1&tr=manual&s=4160af652d725be4263d5077a085931c
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-6dd8019704bd3ad81bf43ec4417e5eb0/component-ota/26/12/15/b76921ef3a3741669d2e0512d22cedd7.html

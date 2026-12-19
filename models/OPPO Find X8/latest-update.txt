@@ -1,10 +1,10 @@
-Update Time: 2026-11-18 02:18:44
+Update Time: 2026-12-19 10:37:30
 Region: CN
-Latest OTA version: PKB110_11.F.41_2410_202611091934
-Version Name: PKB110_17.0.1.200(CN01)
+Latest OTA version: PKB110_11.F.46_2460_202612081310
+Version Name: PKB110_17.0.2.300(CN01)
 Android Version: Android 17
-ColorOS Version: PKB110_17.0.1.200(CN01)
-Security Patch: 2026-11-01
-Release Time: 2026/11/18 01:30:07
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=d46d441d472bb94411496d0fbe68ed29&p=a6c78fdd3654888b39ceddad449a3366c476f4b54f3454f483b600e9c3215896bced37dbb27a3924ee33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=cd191572ed03ecda2fde30963f7a1fb3&id=6af26de77d8131017f159a9a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=d8e3c631d050ddfb327213528c949e5c
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-d46d441d472bb94411496d0fbe68ed29/component-ota/26/11/18/3894ce522ada4423b706b631010ce85f.html
+ColorOS Version: PKB110_17.0.2.300(CN01)
+Security Patch: 2026-12-01
+Release Time: 2026/12/19 08:54:09
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=5269e1b69d024f7951bc69dfc2ed9a3f&p=a6c78fdd3657888a31ced8af469c35319170ffe81c3054f380b85abc91795190bfbb6289e62c3273e838d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=39b5fc11252feca786e63c78938e71e1&id=6b26434e7d8131017f15d922&taste=1&supportDLTaste=0&mode=1&tr=manual&s=de9ea4851bca5b4fdad06543b56403eb
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-5269e1b69d024f7951bc69dfc2ed9a3f/component-ota/26/12/19/45326222b623456e8e36908f1583925b.html

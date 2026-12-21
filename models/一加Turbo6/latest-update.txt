@@ -1,10 +1,10 @@
-Update Time: 2026-11-18 10:38:26
+Update Time: 2026-12-21 08:43:46
 Region: CN
-Latest OTA version: PLU110_11.C.13_1130_202611111814
-Version Name: PLU110_17.0.0.100(CN01)
+Latest OTA version: PLU110_11.C.19_1190_202612121630
+Version Name: PLU110_17.0.0.110(CN01)
 Android Version: Android 17
-ColorOS Version: PLU110_17.0.0.100(CN01)
-Security Patch: 2026-10-01
-Release Time: 2026/11/18 07:14:12
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=80202dc7c153b8151a0556742461b24d&p=a6c78fdd3654888b3bce8ca9469d35379270f9e34f3554f484b85aed912855c7e2ed678aee2a6373be3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=638a6b42c3b8e281df978ea23c414f3e&id=6af5a106350d39017fff40d0&taste=1&supportDLTaste=0&mode=1&tr=manual&s=11aebae48e15118eed22aaa4c563709d
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-80202dc7c153b8151a0556742461b24d/component-ota/26/11/18/c167d87851e44e3e9e82442be362622c.html
+ColorOS Version: PLU110_17.0.0.110(CN01)
+Security Patch: 2026-12-01
+Release Time: 2026/12/21 03:06:51
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=1d706bc311cb9e4bce40ce302258eb9d&p=a6c78fdd3657888b3bcedca9169b6467c322f4e21c3354f0d4bd5beec02e0594bfea65dcb52c3375b56fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=1e7eb02c94a8e794512d2f3090dae68f&id=6b1d2a8d7d8131017f15d03d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=6043f4a5b0a2ef722d3d04cb3d1b9a1f
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-1d706bc311cb9e4bce40ce302258eb9d/component-ota/26/12/21/c81441ad1d3a422d8dfa10acd92d7245.html

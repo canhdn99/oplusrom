@@ -1,10 +1,10 @@
-Update Time: 2026-11-10 04:02:17
+Update Time: 2026-12-22 07:54:25
 Region: CN
-Latest OTA version: PJD110_11.H.11_3110_202610291230
-Version Name: PJD110_17.0.0.100(CN01)
+Latest OTA version: PJD110_11.H.15_3150_202612130024
+Version Name: PJD110_17.0.2.300(CN01)
 Android Version: Android 17
-ColorOS Version: PJD110_17.0.0.100(CN01)
-Security Patch: 2026-11-01
-Release Time: 2026/11/10 03:33:12
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=85d6e4cafaaf9a679655f93fb645bda6&p=a6c78fdd3655888830ce8bab4b9764679476f4e8196554f68cb65bbb967e5697e2ed6bdde0293023b86ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=92f5977da70cec46fc6bfd8fe57bcda1&id=6ae336e4350d39017fff28e6&taste=1&supportDLTaste=0&mode=1&tr=manual&s=13c8580452ba217bcc43503f15e1256d
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-85d6e4cafaaf9a679655f93fb645bda6/component-ota/26/11/10/7fd0def4dfff4e0e82fd4c438e81ff8f.html
+ColorOS Version: PJD110_17.0.2.300(CN01)
+Security Patch: 2026-12-01
+Release Time: 2026/12/22 06:20:41
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=6d6f72e5b99e9e99a1bf70ee4299c6db&p=a6c78fdd3657888b3ace8eae409f34609571f9e01c3554f6d7bd5bbbc0795595eaea6a8eef2d3321be32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=ecd48bd7929ba2bf7a24878e2cef2024&id=6b1e8b6f7d8131017f15d097&taste=1&supportDLTaste=0&mode=1&tr=manual&s=582c5ae008e4e479d3379d9c93d2e26a
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-6d6f72e5b99e9e99a1bf70ee4299c6db/component-ota/26/12/22/8423bda70250405c89149b533777c9e7.html

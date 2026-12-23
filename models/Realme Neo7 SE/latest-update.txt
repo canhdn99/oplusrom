@@ -1,10 +1,10 @@
-Update Time: 2026-11-12 12:30:53
+Update Time: 2026-12-23 08:39:15
 Region: CN
-Latest OTA version: RMX5080_11.F.10_2100_202611051042
-Version Name: RMX5080_17.0.0.110(CN01)
+Latest OTA version: RMX5080_11.F.11_2110_202612141300
+Version Name: RMX5080_17.0.2.300(CN01)
 Android Version: Android 17
-ColorOS Version: RMX5080_17.0.0.110(CN01)
-Security Patch: 2026-10-01
-Release Time: 2026/11/12 09:51:57
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=c60e578c54e6d2ce3473a0973fb18eee&p=a6c78fdd3654888a3cce8eaf43cc62359f24fab51f6254f08dba5beb912e5897efeb67d9e57d3324bf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=ea4e27b450434c70eea0d6bd64fc9611&id=6aec0b6b7d8131017f1593ca&taste=1&supportDLTaste=0&mode=1&tr=manual&s=07865448a9a5c91f1b2631e82be565b4
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-c60e578c54e6d2ce3473a0973fb18eee/component-ota/26/11/12/2af47fac1fdd49cb99cc6037d5b71ab9.html
+ColorOS Version: RMX5080_17.0.2.300(CN01)
+Security Patch: 2026-12-01
+Release Time: 2026/12/23 03:51:42
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=923512ac6a910d4cadc7517e977a2c27&p=a6c78fdd3657888b3dcedaaa13cd60309324f9e4193354fe87be00eec02f57c4e8ed6789b6783827e96dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=2c8c0553870fee36b903ffcc401e1db8&id=6b1fb231350d39017fff720a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=9ecdaa4450f5793c05fe7db75985b5fe
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-923512ac6a910d4cadc7517e977a2c27/component-ota/26/12/23/d959f64bee1b47f8901a92d8a23512bd.html

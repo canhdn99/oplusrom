@@ -1,10 +1,10 @@
-Update Time: 2026-12-04 09:53:13
+Update Time: 2026-12-23 16:28:42
 Region: GL
-Latest OTA version: CPH2653_11.H.08_3080_202611130254
-Version Name: CPH2653_17.0.1.202(EX01)
+Latest OTA version: CPH2653_11.H.10_3100_202612081708
+Version Name: CPH2653_17.0.2.300(EX01)
 Android Version: Android 17
-ColorOS Version: CPH2653_17.0.1.202(EX01)
-Security Patch: 2026-11-01
-Release Time: 2026/12/04 09:38:32
-ROM Download Link: https://component-ota-sg.allawnos.com/downloadCheck?c=0e5f63a2fe94cdd65f4f432c7223ee26&p=f088224e016a1389a7bc93044066d665457419957b33c0e92d1c9d869994843f16b7634efe0029b6160c452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=335e91c402daabcbd89f4460510395c7&id=6af7780c350d39017fff42e7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1b96362fc043c448ccc310ee931841eb
-Changelogs: https://gauss-componentotamanual.allawnofs.com/remove-0e5f63a2fe94cdd65f4f432c7223ee26/component-ota/26/12/04/8e89ae80da2a4bf08b39d66cf4124d92.html
+ColorOS Version: CPH2653_17.0.2.300(EX01)
+Security Patch: 2026-12-01
+Release Time: 2026/12/23 09:46:26
+ROM Download Link: https://component-ota-sg.allawnos.com/downloadCheck?c=2ecca5895658633c9d02318e9ac25667&p=f088224e01691388acbc94021536d460457c18932c33c0eb7c1f9d82c8c3d56040b1354dfb0726b3110a452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=a0ba607603c5ffc4dbe6bc5669383895&id=6b18223b7d8131017f15cb66&taste=1&supportDLTaste=0&mode=1&tr=manual&s=7b1892800a407b8f145d7a20e0bde9e6
+Changelogs: https://gauss-componentotamanual.allawnofs.com/remove-2ecca5895658633c9d02318e9ac25667/component-ota/26/12/23/e5a1cec6beca44f7a8c8cec55d52265a.html

@@ -1,10 +1,10 @@
-Update Time: 2026-11-26 12:12:32
+Update Time: 2026-12-23 16:28:41
 Region: CN
-Latest OTA version: PGEM10_11.H.12_3120_202611131807
-Version Name: PGEM10_16.0.5.1301(CN01)
-Android Version: Android 16
-ColorOS Version: PGEM10_16.0.5.1301(CN01)
+Latest OTA version: PGEM10_11.J.10_4100_202612182040
+Version Name: PGEM10_17.0.1.201(CN01)
+Android Version: Android 17
+ColorOS Version: PGEM10_17.0.1.201(CN01)
 Security Patch: 2026-11-01
-Release Time: 2026/11/26 10:02:38
-ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=b3e70ed360fd40d85a56f342baca0519&p=a6c78fdd3654888b3fcedda74b9f34609e74fbb44b6654a6d7ec00bf912d0294ecee618fe32e6424bc3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=b994e0e569fe90098d3f35f9c04bc20d&id=6afa66327d8131017f15a281&taste=1&supportDLTaste=0&mode=1&tr=manual&s=77d5d68e3933c6a7cbdea9eee581aefa
-Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-b3e70ed360fd40d85a56f342baca0519/component-ota/26/11/26/0ff63b8930084a7ea0337e93b4897eac.html
+Release Time: 2026/12/23 09:08:59
+ROM Download Link: https://component-ota-cn.allawntech.com/downloadCheck?c=1ed40603db49805cfdbcfc0d5435613e&p=a6c78fdd3657888b31ce88fb139e32629e24f4e1196054a483bc03bc937904c1e3ed668ab52a6424bc69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=fe34024d9f39b42158485616cdcd9092&id=6b2b815d7d8131017f15dcc2&taste=1&supportDLTaste=0&mode=1&tr=manual&s=91db9f5432198041db08aa3dc3f083c2
+Changelogs: https://gauss-compotacostauto-cn.allawnfs.com/remove-1ed40603db49805cfdbcfc0d5435613e/component-ota/26/12/23/656d5aba70314a71aee79e984d3ed5a0.html
